@@ -1,0 +1,107 @@
+2025-11-17 00:09:22.778 [MQTT Rec: provider-id_inbound] ERROR o.s.i.m.i.MqttPahoMessageDrivenChannelAdapter:250 - Lost connection: 已断开连接
+2025-11-17 01:54:32.266 [MQTT Call: provider-id_inbound] ERROR org.hibernate.engine.jdbc.spi.SqlExceptionHelper:150 - HikariPool-1 - Connection is not available, request timed out after 6310045ms (total=9, active=0, idle=9, waiting=0)
+2025-11-17 01:54:32.266 [MQTT Call: provider-id_inbound] ERROR org.hibernate.engine.jdbc.spi.SqlExceptionHelper:150 - No operations allowed after connection closed.
+2025-11-17 02:00:28.102 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-11-17 22:36:28.324 [SpringApplicationShutdownHook] ERROR o.s.i.m.i.MqttPahoMessageDrivenChannelAdapter:149 - Exception while unsubscribing
+org.eclipse.paho.client.mqttv3.MqttException: 客户机未连接
+	at org.eclipse.paho.client.mqttv3.internal.ExceptionHelper.createMqttException(ExceptionHelper.java:31)
+	at org.eclipse.paho.client.mqttv3.internal.ClientComms.sendNoWait(ClientComms.java:205)
+	at org.eclipse.paho.client.mqttv3.MqttAsyncClient.unsubscribe(MqttAsyncClient.java:1244)
+	at org.eclipse.paho.client.mqttv3.MqttAsyncClient.unsubscribe(MqttAsyncClient.java:1195)
+	at org.springframework.integration.mqtt.inbound.MqttPahoMessageDrivenChannelAdapter.doStop(MqttPahoMessageDrivenChannelAdapter.java:215)
+	at org.springframework.integration.endpoint.AbstractEndpoint.doStop(AbstractEndpoint.java:211)
+	at org.springframework.integration.endpoint.AbstractEndpoint.stop(AbstractEndpoint.java:192)
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStop(DefaultLifecycleProcessor.java:384)
+	at org.springframework.context.support.DefaultLifecycleProcessor$LifecycleGroup.stop(DefaultLifecycleProcessor.java:526)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.context.support.DefaultLifecycleProcessor.stopBeans(DefaultLifecycleProcessor.java:353)
+	at org.springframework.context.support.DefaultLifecycleProcessor.onClose(DefaultLifecycleProcessor.java:253)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1172)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:174)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1126)
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:147)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:116)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2025-11-17 22:38:58.126 [main] ERROR o.s.b.diagnostics.LoggingFailureAnalysisReporter:40 - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field mqttService in com.example.remote.controller.MqttControllerV2 required a bean of type 'com.example.remote.service.AliyunMqttService' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'com.example.remote.service.AliyunMqttService' in your configuration.
+
+2025-11-17 22:42:25.207 [MQTT Rec: provider-id_inbound] ERROR o.s.i.m.i.MqttPahoMessageDrivenChannelAdapter:250 - Lost connection: 已断开连接
+2025-11-17 22:42:27.931 [MQTT Rec: provider-id_inbound] ERROR o.s.i.m.i.MqttPahoMessageDrivenChannelAdapter:250 - Lost connection: 已断开连接
+2025-11-17 22:42:30.742 [MQTT Rec: provider-id_inbound] ERROR o.s.i.m.i.MqttPahoMessageDrivenChannelAdapter:250 - Lost connection: 已断开连接
+2025-11-17 22:42:34.188 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-11-17 22:47:07.813 [MQTT Rec: provider-id_inbound] ERROR o.s.i.m.i.MqttPahoMessageDrivenChannelAdapter:250 - Lost connection: 已断开连接
+2025-11-17 22:47:08.099 [SpringApplicationShutdownHook] ERROR o.s.i.m.i.MqttPahoMessageDrivenChannelAdapter:149 - Exception while unsubscribing
+org.eclipse.paho.client.mqttv3.MqttException: 客户机未连接
+	at org.eclipse.paho.client.mqttv3.internal.ExceptionHelper.createMqttException(ExceptionHelper.java:31)
+	at org.eclipse.paho.client.mqttv3.internal.ClientComms.sendNoWait(ClientComms.java:205)
+	at org.eclipse.paho.client.mqttv3.MqttAsyncClient.unsubscribe(MqttAsyncClient.java:1244)
+	at org.eclipse.paho.client.mqttv3.MqttAsyncClient.unsubscribe(MqttAsyncClient.java:1195)
+	at org.springframework.integration.mqtt.inbound.MqttPahoMessageDrivenChannelAdapter.doStop(MqttPahoMessageDrivenChannelAdapter.java:215)
+	at org.springframework.integration.endpoint.AbstractEndpoint.doStop(AbstractEndpoint.java:211)
+	at org.springframework.integration.endpoint.AbstractEndpoint.stop(AbstractEndpoint.java:192)
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStop(DefaultLifecycleProcessor.java:384)
+	at org.springframework.context.support.DefaultLifecycleProcessor$LifecycleGroup.stop(DefaultLifecycleProcessor.java:526)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.context.support.DefaultLifecycleProcessor.stopBeans(DefaultLifecycleProcessor.java:353)
+	at org.springframework.context.support.DefaultLifecycleProcessor.onClose(DefaultLifecycleProcessor.java:253)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1172)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1126)
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:147)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:116)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2025-11-17 22:47:47.526 [MQTT Rec: provider-id_inbound] ERROR o.s.i.m.i.MqttPahoMessageDrivenChannelAdapter:250 - Lost connection: 已断开连接
+2025-11-17 22:47:48.089 [SpringApplicationShutdownHook] ERROR o.s.i.m.i.MqttPahoMessageDrivenChannelAdapter:149 - Exception while unsubscribing
+org.eclipse.paho.client.mqttv3.MqttException: 客户机未连接
+	at org.eclipse.paho.client.mqttv3.internal.ExceptionHelper.createMqttException(ExceptionHelper.java:31)
+	at org.eclipse.paho.client.mqttv3.internal.ClientComms.sendNoWait(ClientComms.java:205)
+	at org.eclipse.paho.client.mqttv3.MqttAsyncClient.unsubscribe(MqttAsyncClient.java:1244)
+	at org.eclipse.paho.client.mqttv3.MqttAsyncClient.unsubscribe(MqttAsyncClient.java:1195)
+	at org.springframework.integration.mqtt.inbound.MqttPahoMessageDrivenChannelAdapter.doStop(MqttPahoMessageDrivenChannelAdapter.java:215)
+	at org.springframework.integration.endpoint.AbstractEndpoint.doStop(AbstractEndpoint.java:211)
+	at org.springframework.integration.endpoint.AbstractEndpoint.stop(AbstractEndpoint.java:192)
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStop(DefaultLifecycleProcessor.java:384)
+	at org.springframework.context.support.DefaultLifecycleProcessor$LifecycleGroup.stop(DefaultLifecycleProcessor.java:526)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.context.support.DefaultLifecycleProcessor.stopBeans(DefaultLifecycleProcessor.java:353)
+	at org.springframework.context.support.DefaultLifecycleProcessor.onClose(DefaultLifecycleProcessor.java:253)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1172)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1126)
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:147)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:116)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2025-11-17 23:00:33.325 [main] ERROR o.s.b.diagnostics.LoggingFailureAnalysisReporter:40 - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field mqttGateWayService in com.example.remote.service.DeviceService required a bean of type 'com.example.remote.mqtt.MqttGateWay' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'com.example.remote.mqtt.MqttGateWay' in your configuration.
+
