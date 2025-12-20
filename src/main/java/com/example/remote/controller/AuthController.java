@@ -6,6 +6,7 @@ import com.example.remote.dto.RegisterRequestDTO;
 import com.example.remote.entity.DeviceButton;
 import com.example.remote.entity.UserInfo;
 import com.example.remote.service.ApiService;
+import com.example.remote.service.OtaService;
 import com.example.remote.service.UserService;
 
 import com.example.remote.utils.ResponseVO;
@@ -41,6 +42,9 @@ public class AuthController {
 
     @Autowired
     private UserService userService;
+
+    @Autowired
+    private OtaService otaService;
 
     @PostMapping("/login")
     @ResponseBody
@@ -97,6 +101,26 @@ public class AuthController {
         return Result.success(userInfo);
     }
 
+    @PostMapping("/{open_id}/mac/{mac}/ota_check")
+    @ResponseBody
+    public ResponseVO<Boolean> otaCheck(@PathVariable(value = "open_id") String openId, @PathVariable(value = "mac") String mac, @RequestBody RegisterRequestDTO req) {
+        boolean needOta = otaService.NeedOta(openId, mac);
+        return Result.success(needOta);
+    }
+    
+    @PostMapping("/{open_id}/mac/{mac}/check_ota_result")
+    @ResponseBody
+    public ResponseVO<Boolean> checkOtaResult(@PathVariable(value = "open_id") String openId, @PathVariable(value = "mac") String mac, @RequestBody RegisterRequestDTO req) {
+        boolean otaResult = otaService.checkOtaResult(openId, mac);
+        return Result.success(otaResult);
+    }
+
+    @PostMapping("/{open_id}/mac/{mac}/device_ota")
+    @ResponseBody
+    public ResponseVO<Boolean> deviceOta(@PathVariable(value = "open_id") String openId, @PathVariable(value = "mac") String mac, @RequestBody RegisterRequestDTO req) {
+        boolean otaSuccess = otaService.deviceOta(openId, mac);
+        return Result.success(otaSuccess);
+    }
 
     @PostMapping("/register")
     @ResponseBody
@@ -158,7 +182,7 @@ public class AuthController {
             // 解码 Base64 字符串
             byte[] imageBytes = Base64.getDecoder().decode(base64Data);
 
-            String staticPath = "/tmp/images";
+            String staticPath = "/var/remote/images";
 
 
             // 生成唯一文件名
