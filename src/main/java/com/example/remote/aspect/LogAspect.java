@@ -38,8 +38,8 @@ public class LogAspect {
 
             // 记录请求日志
             LogUtils.info(logger, "URL: {}", request.getRequestURL().toString());
-            LogUtils.info(logger, "HTTP_METHOD: {}", request.getMethod());
-            LogUtils.info(logger, "IP: {}", request.getRemoteAddr());
+            //LogUtils.info(logger, "HTTP_METHOD: {}", request.getMethod());
+            //LogUtils.info(logger, "IP: {}", request.getRemoteAddr());
             LogUtils.info(logger, "CLASS_METHOD: {}", joinPoint.getSignature().getDeclaringTypeName() + "." + joinPoint.getSignature().getName());
             LogUtils.info(logger, "ARGS: {}", Arrays.toString(joinPoint.getArgs()));
         }

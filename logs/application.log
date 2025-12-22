@@ -1,13 +1,217 @@
-2025-12-20 23:24:17.835 [main] INFO  com.example.remote.RemoteApplicationTests:53 - Starting RemoteApplicationTests using Java 17.0.14 with PID 82530 (started by fish in /Users/fish/Desktop/remote)
-2025-12-20 23:24:17.839 [main] INFO  com.example.remote.RemoteApplicationTests:652 - No active profile set, falling back to 1 default profile: "default"
-2025-12-20 23:24:20.257 [main] INFO  com.zaxxer.hikari.HikariDataSource:109 - HikariPool-1 - Starting...
-2025-12-20 23:24:20.266 [main] WARN  com.zaxxer.hikari.util.DriverDataSource:68 - Registered driver with driverClassName=com.mysql.jdbc.Driver was not found, trying direct instantiation.
-2025-12-20 23:24:21.714 [main] INFO  com.zaxxer.hikari.pool.HikariPool:554 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4b508371
-2025-12-20 23:24:21.720 [main] INFO  com.zaxxer.hikari.HikariDataSource:122 - HikariPool-1 - Start completed.
-2025-12-20 23:24:28.318 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration:241 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-12-20 23:24:29.656 [main] INFO  com.example.remote.RemoteApplicationTests:59 - Started RemoteApplicationTests in 12.338 seconds (process running for 13.759)
-2025-12-20 23:24:29.851 [MQTT Call: provider-id_inbound] INFO  com.example.remote.mqtt.MqttInBoundConfiguration:19 - 心跳打印日志：{"cmdType":3,"sn":21,"data":{"mac":"8856A6746C14","ver":"0.0.21","cousumeCnt":1105}}
-2025-12-20 23:24:30.036 [MQTT Call: provider-id_inbound] DEBUG org.hibernate.SQL:135 - update device d1_0 set update_time=?,version=? where d1_0.mac=? and d1_0.is_delete=?
-2025-12-20 23:24:33.173 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
-2025-12-20 23:24:35.697 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:349 - HikariPool-1 - Shutdown initiated...
-2025-12-20 23:24:36.225 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:351 - HikariPool-1 - Shutdown completed.
+2025-12-21 00:01:19.861 [main] INFO  com.example.remote.RemoteApplicationTests:53 - Starting RemoteApplicationTests using Java 17.0.14 with PID 91962 (started by fish in /Users/fish/Desktop/remote)
+2025-12-21 00:01:19.865 [main] INFO  com.example.remote.RemoteApplicationTests:652 - No active profile set, falling back to 1 default profile: "default"
+2025-12-21 00:01:22.054 [main] INFO  com.zaxxer.hikari.HikariDataSource:109 - HikariPool-1 - Starting...
+2025-12-21 00:01:22.064 [main] WARN  com.zaxxer.hikari.util.DriverDataSource:68 - Registered driver with driverClassName=com.mysql.jdbc.Driver was not found, trying direct instantiation.
+2025-12-21 00:01:23.111 [main] INFO  com.zaxxer.hikari.pool.HikariPool:554 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@77ecdc2b
+2025-12-21 00:01:23.119 [main] INFO  com.zaxxer.hikari.HikariDataSource:122 - HikariPool-1 - Start completed.
+2025-12-21 00:01:28.462 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration:241 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-21 00:01:29.699 [main] INFO  com.example.remote.RemoteApplicationTests:59 - Started RemoteApplicationTests in 10.434 seconds (process running for 11.814)
+2025-12-21 00:01:35.373 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:349 - HikariPool-1 - Shutdown initiated...
+2025-12-21 00:01:35.899 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:351 - HikariPool-1 - Shutdown completed.
+2025-12-21 12:24:56.257 [main] INFO  com.example.remote.RemoteApplication:53 - Starting RemoteApplication using Java 17.0.14 with PID 37486 (/Users/fish/Desktop/remote/target/classes started by fish in /Users/fish/Desktop/remote)
+2025-12-21 12:24:56.262 [main] INFO  com.example.remote.RemoteApplication:652 - No active profile set, falling back to 1 default profile: "default"
+2025-12-21 12:24:59.030 [main] INFO  org.apache.coyote.http11.Http11NioProtocol:173 - Initializing ProtocolHandler ["http-nio-8080"]
+2025-12-21 12:24:59.033 [main] INFO  org.apache.catalina.core.StandardService:173 - Starting service [Tomcat]
+2025-12-21 12:24:59.034 [main] INFO  org.apache.catalina.core.StandardEngine:173 - Starting Servlet engine: [Apache Tomcat/10.1.34]
+2025-12-21 12:24:59.140 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]:173 - Initializing Spring embedded WebApplicationContext
+2025-12-21 12:24:59.386 [main] INFO  com.zaxxer.hikari.HikariDataSource:109 - HikariPool-1 - Starting...
+2025-12-21 12:24:59.394 [main] WARN  com.zaxxer.hikari.util.DriverDataSource:68 - Registered driver with driverClassName=com.mysql.jdbc.Driver was not found, trying direct instantiation.
+2025-12-21 12:25:00.517 [main] INFO  com.zaxxer.hikari.pool.HikariPool:554 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2987d0fa
+2025-12-21 12:25:00.520 [main] INFO  com.zaxxer.hikari.HikariDataSource:122 - HikariPool-1 - Start completed.
+2025-12-21 12:25:06.802 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration:241 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-21 12:25:07.681 [main] INFO  org.apache.coyote.http11.Http11NioProtocol:173 - Starting ProtocolHandler ["http-nio-8080"]
+2025-12-21 12:25:07.728 [main] INFO  com.example.remote.RemoteApplication:59 - Started RemoteApplication in 12.432 seconds (process running for 13.193)
+2025-12-21 12:25:27.826 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]:173 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-21 12:25:27.924 [http-nio-8080-exec-1] WARN  o.s.w.s.m.support.DefaultHandlerExceptionResolver:254 - Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public com.example.remote.utils.ResponseVO<java.lang.Boolean> com.example.remote.controller.AuthController.deviceOta(java.lang.String,java.lang.String,com.example.remote.dto.RegisterRequestDTO)]
+2025-12-21 12:25:37.124 [http-nio-8080-exec-4] INFO  com.example.remote.aspect.LogAspect:19 - URL: http://localhost:8080/api/auth/oangE7MKlWy54jb1TdpsVebdQsso/mac/8856a6746cf4/device_ota
+2025-12-21 12:25:37.127 [http-nio-8080-exec-4] INFO  com.example.remote.aspect.LogAspect:19 - CLASS_METHOD: com.example.remote.controller.AuthController.deviceOta
+2025-12-21 12:25:37.127 [http-nio-8080-exec-4] INFO  com.example.remote.aspect.LogAspect:19 - ARGS: [oangE7MKlWy54jb1TdpsVebdQsso, 8856a6746cf4, com.example.remote.dto.RegisterRequestDTO@6c7f14e]
+2025-12-21 12:25:40.357 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL:135 - select d1_0.device_id,d1_0.create_time,d1_0.is_delete,d1_0.mac,d1_0.name,d1_0.open_id,d1_0.status,d1_0.update_time,d1_0.url,d1_0.version from device d1_0 where d1_0.mac=? and d1_0.open_id=? and d1_0.is_delete=?
+2025-12-21 12:25:46.083 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL:135 - select oi1_0.id,oi1_0.is_delete,oi1_0.url,oi1_0.version from ota_info oi1_0 where oi1_0.is_delete=? order by oi1_0.id limit ?
+2025-12-21 12:28:39.118 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool:797 - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m27s297ms).
+2025-12-21 12:28:39.136 [MQTT Ping: provider-id_outbound] ERROR o.eclipse.paho.client.mqttv3.internal.ClientState:210 - provider-id_outbound: Timed out as no write activity, keepAlive=60,000,000,000 lastOutboundActivity=29,702,247,028,124 lastInboundActivity=29,702,228,265,716 time=29,838,689,576,262 lastPing=0
+2025-12-21 12:28:39.136 [http-nio-8080-exec-4] INFO  com.example.remote.aspect.LogAspect:19 - RESPONSE: {"code":200,"message":"success","data":true}
+2025-12-21 12:28:39.145 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 12:28:39.233 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:349 - HikariPool-1 - Shutdown initiated...
+2025-12-21 12:28:39.748 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:351 - HikariPool-1 - Shutdown completed.
+2025-12-21 12:28:49.369 [main] INFO  com.example.remote.RemoteApplication:53 - Starting RemoteApplication using Java 17.0.14 with PID 38653 (/Users/fish/Desktop/remote/target/classes started by fish in /Users/fish/Desktop/remote)
+2025-12-21 12:28:49.374 [main] INFO  com.example.remote.RemoteApplication:652 - No active profile set, falling back to 1 default profile: "default"
+2025-12-21 12:28:52.132 [main] INFO  org.apache.coyote.http11.Http11NioProtocol:173 - Initializing ProtocolHandler ["http-nio-8080"]
+2025-12-21 12:28:52.135 [main] INFO  org.apache.catalina.core.StandardService:173 - Starting service [Tomcat]
+2025-12-21 12:28:52.135 [main] INFO  org.apache.catalina.core.StandardEngine:173 - Starting Servlet engine: [Apache Tomcat/10.1.34]
+2025-12-21 12:28:52.254 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]:173 - Initializing Spring embedded WebApplicationContext
+2025-12-21 12:28:52.504 [main] INFO  com.zaxxer.hikari.HikariDataSource:109 - HikariPool-1 - Starting...
+2025-12-21 12:28:52.511 [main] WARN  com.zaxxer.hikari.util.DriverDataSource:68 - Registered driver with driverClassName=com.mysql.jdbc.Driver was not found, trying direct instantiation.
+2025-12-21 12:28:53.586 [main] INFO  com.zaxxer.hikari.pool.HikariPool:554 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6cd2cb2
+2025-12-21 12:28:53.589 [main] INFO  com.zaxxer.hikari.HikariDataSource:122 - HikariPool-1 - Start completed.
+2025-12-21 12:28:59.072 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration:241 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-21 12:28:59.878 [main] INFO  org.apache.coyote.http11.Http11NioProtocol:173 - Starting ProtocolHandler ["http-nio-8080"]
+2025-12-21 12:28:59.924 [main] INFO  com.example.remote.RemoteApplication:59 - Started RemoteApplication in 11.406 seconds (process running for 12.019)
+2025-12-21 12:29:05.054 [http-nio-8080-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]:173 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-21 12:29:05.306 [http-nio-8080-exec-2] INFO  com.example.remote.aspect.LogAspect:19 - URL: http://localhost:8080/api/auth/oangE7MKlWy54jb1TdpsVebdQsso/mac/8856a6746cf4/device_ota
+2025-12-21 12:29:05.310 [http-nio-8080-exec-2] INFO  com.example.remote.aspect.LogAspect:19 - CLASS_METHOD: com.example.remote.controller.AuthController.deviceOta
+2025-12-21 12:29:05.311 [http-nio-8080-exec-2] INFO  com.example.remote.aspect.LogAspect:19 - ARGS: [oangE7MKlWy54jb1TdpsVebdQsso, 8856a6746cf4, com.example.remote.dto.RegisterRequestDTO@3ee4a5c6]
+2025-12-21 12:29:08.624 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL:135 - select d1_0.device_id,d1_0.create_time,d1_0.is_delete,d1_0.mac,d1_0.name,d1_0.open_id,d1_0.status,d1_0.update_time,d1_0.url,d1_0.version from device d1_0 where d1_0.mac=? and d1_0.open_id=? and d1_0.is_delete=?
+2025-12-21 12:29:10.983 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL:135 - select oi1_0.id,oi1_0.is_delete,oi1_0.url,oi1_0.version from ota_info oi1_0 where oi1_0.is_delete=? order by oi1_0.id limit ?
+2025-12-21 12:29:36.861 [http-nio-8080-exec-2] INFO  com.example.remote.aspect.LogAspect:19 - RESPONSE: {"code":200,"message":"success","data":true}
+2025-12-21 12:29:40.070 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 12:29:47.001 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:349 - HikariPool-1 - Shutdown initiated...
+2025-12-21 12:29:47.529 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:351 - HikariPool-1 - Shutdown completed.
+2025-12-21 12:29:57.950 [main] INFO  com.example.remote.RemoteApplication:53 - Starting RemoteApplication using Java 17.0.14 with PID 39015 (/Users/fish/Desktop/remote/target/classes started by fish in /Users/fish/Desktop/remote)
+2025-12-21 12:29:57.954 [main] INFO  com.example.remote.RemoteApplication:652 - No active profile set, falling back to 1 default profile: "default"
+2025-12-21 12:30:01.111 [main] INFO  org.apache.coyote.http11.Http11NioProtocol:173 - Initializing ProtocolHandler ["http-nio-8080"]
+2025-12-21 12:30:01.114 [main] INFO  org.apache.catalina.core.StandardService:173 - Starting service [Tomcat]
+2025-12-21 12:30:01.115 [main] INFO  org.apache.catalina.core.StandardEngine:173 - Starting Servlet engine: [Apache Tomcat/10.1.34]
+2025-12-21 12:30:01.227 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]:173 - Initializing Spring embedded WebApplicationContext
+2025-12-21 12:30:01.549 [main] INFO  com.zaxxer.hikari.HikariDataSource:109 - HikariPool-1 - Starting...
+2025-12-21 12:30:01.555 [main] WARN  com.zaxxer.hikari.util.DriverDataSource:68 - Registered driver with driverClassName=com.mysql.jdbc.Driver was not found, trying direct instantiation.
+2025-12-21 12:30:02.631 [main] INFO  com.zaxxer.hikari.pool.HikariPool:554 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1fd37440
+2025-12-21 12:30:02.636 [main] INFO  com.zaxxer.hikari.HikariDataSource:122 - HikariPool-1 - Start completed.
+2025-12-21 12:30:08.038 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration:241 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-21 12:30:08.924 [main] INFO  org.apache.coyote.http11.Http11NioProtocol:173 - Starting ProtocolHandler ["http-nio-8080"]
+2025-12-21 12:30:08.987 [main] INFO  com.example.remote.RemoteApplication:59 - Started RemoteApplication in 11.885 seconds (process running for 12.56)
+2025-12-21 12:30:11.721 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]:173 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-21 12:30:11.896 [http-nio-8080-exec-1] INFO  com.example.remote.aspect.LogAspect:19 - URL: http://localhost:8080/api/auth/oangE7MKlWy54jb1TdpsVebdQsso/mac/8856a6746cf4/device_ota
+2025-12-21 12:30:11.898 [http-nio-8080-exec-1] INFO  com.example.remote.aspect.LogAspect:19 - CLASS_METHOD: com.example.remote.controller.AuthController.deviceOta
+2025-12-21 12:30:11.899 [http-nio-8080-exec-1] INFO  com.example.remote.aspect.LogAspect:19 - ARGS: [oangE7MKlWy54jb1TdpsVebdQsso, 8856a6746cf4, com.example.remote.dto.RegisterRequestDTO@6997bf4]
+2025-12-21 12:30:12.030 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL:135 - select d1_0.device_id,d1_0.create_time,d1_0.is_delete,d1_0.mac,d1_0.name,d1_0.open_id,d1_0.status,d1_0.update_time,d1_0.url,d1_0.version from device d1_0 where d1_0.mac=? and d1_0.open_id=? and d1_0.is_delete=?
+2025-12-21 12:30:12.206 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL:135 - select oi1_0.id,oi1_0.is_delete,oi1_0.url,oi1_0.version from ota_info oi1_0 where oi1_0.is_delete=? order by oi1_0.id limit ?
+2025-12-21 12:30:12.757 [http-nio-8080-exec-1] INFO  com.example.remote.aspect.LogAspect:19 - RESPONSE: {"code":200,"message":"success","data":true}
+2025-12-21 12:30:13.285 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 12:30:32.975 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:349 - HikariPool-1 - Shutdown initiated...
+2025-12-21 12:30:33.491 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:351 - HikariPool-1 - Shutdown completed.
+2025-12-21 12:59:03.056 [main] INFO  com.example.remote.RemoteApplication:53 - Starting RemoteApplication using Java 17.0.14 with PID 47195 (/Users/fish/Desktop/remote/target/classes started by fish in /Users/fish/Desktop/remote)
+2025-12-21 12:59:03.060 [main] INFO  com.example.remote.RemoteApplication:652 - No active profile set, falling back to 1 default profile: "default"
+2025-12-21 12:59:06.126 [main] INFO  org.apache.coyote.http11.Http11NioProtocol:173 - Initializing ProtocolHandler ["http-nio-8080"]
+2025-12-21 12:59:06.128 [main] INFO  org.apache.catalina.core.StandardService:173 - Starting service [Tomcat]
+2025-12-21 12:59:06.129 [main] INFO  org.apache.catalina.core.StandardEngine:173 - Starting Servlet engine: [Apache Tomcat/10.1.34]
+2025-12-21 12:59:06.223 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]:173 - Initializing Spring embedded WebApplicationContext
+2025-12-21 12:59:06.529 [main] INFO  com.zaxxer.hikari.HikariDataSource:109 - HikariPool-1 - Starting...
+2025-12-21 12:59:06.541 [main] WARN  com.zaxxer.hikari.util.DriverDataSource:68 - Registered driver with driverClassName=com.mysql.jdbc.Driver was not found, trying direct instantiation.
+2025-12-21 12:59:07.552 [main] INFO  com.zaxxer.hikari.pool.HikariPool:554 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@42ff9a77
+2025-12-21 12:59:07.559 [main] INFO  com.zaxxer.hikari.HikariDataSource:122 - HikariPool-1 - Start completed.
+2025-12-21 12:59:13.152 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration:241 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-21 12:59:14.063 [main] INFO  org.apache.coyote.http11.Http11NioProtocol:173 - Starting ProtocolHandler ["http-nio-8080"]
+2025-12-21 12:59:14.117 [main] INFO  com.example.remote.RemoteApplication:59 - Started RemoteApplication in 11.91 seconds (process running for 12.662)
+2025-12-21 12:59:18.085 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]:173 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-21 12:59:18.287 [http-nio-8080-exec-1] INFO  com.example.remote.aspect.LogAspect:19 - URL: http://localhost:8080/ota/8856a6746cf4/push
+2025-12-21 12:59:18.291 [http-nio-8080-exec-1] INFO  com.example.remote.aspect.LogAspect:19 - CLASS_METHOD: com.example.remote.controller.OtaController.OtaPush
+2025-12-21 12:59:18.292 [http-nio-8080-exec-1] INFO  com.example.remote.aspect.LogAspect:19 - ARGS: [8856a6746cf4, com.example.remote.utils.OtaRequest@7df524e6]
+2025-12-21 12:59:18.293 [http-nio-8080-exec-1] INFO  com.example.remote.controller.OtaController:31 - start ota
+2025-12-21 12:59:18.792 [http-nio-8080-exec-1] INFO  com.example.remote.aspect.LogAspect:19 - RESPONSE: {"code":200,"message":"success","data":"发送成功"}
+2025-12-21 12:59:35.578 [http-nio-8080-exec-3] INFO  com.example.remote.aspect.LogAspect:19 - URL: http://localhost:8080/ota/8856A6746CF4/push
+2025-12-21 12:59:35.579 [http-nio-8080-exec-3] INFO  com.example.remote.aspect.LogAspect:19 - CLASS_METHOD: com.example.remote.controller.OtaController.OtaPush
+2025-12-21 12:59:35.579 [http-nio-8080-exec-3] INFO  com.example.remote.aspect.LogAspect:19 - ARGS: [8856A6746CF4, com.example.remote.utils.OtaRequest@f2d3a19]
+2025-12-21 12:59:35.580 [http-nio-8080-exec-3] INFO  com.example.remote.controller.OtaController:31 - start ota
+2025-12-21 12:59:35.583 [http-nio-8080-exec-3] INFO  com.example.remote.aspect.LogAspect:19 - RESPONSE: {"code":200,"message":"success","data":"发送成功"}
+2025-12-21 12:59:37.638 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:00.016 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - scheduleTaskWithCar
+2025-12-21 13:00:00.181 [scheduling-1] DEBUG org.hibernate.SQL:135 - select d1_0.device_id,d1_0.create_time,d1_0.is_delete,d1_0.mac,d1_0.name,d1_0.open_id,d1_0.status,d1_0.update_time,d1_0.url,d1_0.version from device d1_0 where d1_0.update_time>? and d1_0.is_delete=?
+2025-12-21 13:00:00.376 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746e80
+2025-12-21 13:00:00.382 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746e80 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,87]}}
+2025-12-21 13:00:01.273 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:01.814 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746e80 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,83]}}
+2025-12-21 13:00:02.227 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746c94
+2025-12-21 13:00:02.232 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746c94 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,87]}}
+2025-12-21 13:00:02.585 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:03.240 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746c94 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,83]}}
+2025-12-21 13:00:03.657 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746c50
+2025-12-21 13:00:03.662 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746c50 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,87]}}
+2025-12-21 13:00:04.669 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746c50 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,83]}}
+2025-12-21 13:00:04.671 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746c20
+2025-12-21 13:00:04.673 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746c20 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,87]}}
+2025-12-21 13:00:04.908 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:05.680 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746c20 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,83]}}
+2025-12-21 13:00:06.100 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746d94
+2025-12-21 13:00:06.102 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746d94 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,87]}}
+2025-12-21 13:00:07.109 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746d94 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,83]}}
+2025-12-21 13:00:07.110 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746bfc
+2025-12-21 13:00:07.114 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746bfc send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,87]}}
+2025-12-21 13:00:07.226 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:08.121 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746bfc send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,83]}}
+2025-12-21 13:00:08.541 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746de8
+2025-12-21 13:00:08.545 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746de8 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,87]}}
+2025-12-21 13:00:08.888 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:09.553 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746de8 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,83]}}
+2025-12-21 13:00:10.145 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746cd8
+2025-12-21 13:00:10.147 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746cd8 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,87]}}
+2025-12-21 13:00:10.504 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:11.155 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746cd8 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,83]}}
+2025-12-21 13:00:11.574 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746d9c
+2025-12-21 13:00:11.576 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746d9c send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,87]}}
+2025-12-21 13:00:12.477 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:12.582 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746d9c send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,83]}}
+2025-12-21 13:00:13.010 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: b8f8620512c0
+2025-12-21 13:00:13.012 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: b8f8620512c0 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,87]}}
+2025-12-21 13:00:13.887 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:14.016 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: b8f8620512c0 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,83]}}
+2025-12-21 13:00:14.446 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746cf4
+2025-12-21 13:00:14.450 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746cf4 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,87]}}
+2025-12-21 13:00:15.135 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:15.456 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746cf4 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,83]}}
+2025-12-21 13:00:15.870 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746ca0
+2025-12-21 13:00:15.872 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746ca0 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,87]}}
+2025-12-21 13:00:16.446 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:16.878 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746ca0 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,83]}}
+2025-12-21 13:00:17.300 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746ce4
+2025-12-21 13:00:17.303 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746ce4 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,87]}}
+2025-12-21 13:00:17.778 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:18.311 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746ce4 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,83]}}
+2025-12-21 13:00:18.732 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746e8c
+2025-12-21 13:00:18.736 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746e8c send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,87]}}
+2025-12-21 13:00:19.072 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:19.746 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746e8c send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,83]}}
+2025-12-21 13:00:20.180 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746e54
+2025-12-21 13:00:20.182 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746e54 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,87]}}
+2025-12-21 13:00:21.190 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746e54 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,83]}}
+2025-12-21 13:00:21.192 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746d58
+2025-12-21 13:00:21.195 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746d58 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,87]}}
+2025-12-21 13:00:21.771 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:22.202 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746d58 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,83]}}
+2025-12-21 13:00:22.614 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746e14
+2025-12-21 13:00:22.616 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746e14 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,87]}}
+2025-12-21 13:00:23.034 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:23.621 [scheduling-1] INFO  com.example.remote.schedule.ScheduledTasks:19 - device mac: 8856a6746e14 send json: {"cmdType":1,"sn":1,"data":{"signalName":"433MHz-1A","loopNumber":8,"addRess":179,"codeData":[179,83]}}
+2025-12-21 13:00:33.635 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:01:00.311 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:349 - HikariPool-1 - Shutdown initiated...
+2025-12-21 13:01:00.827 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:351 - HikariPool-1 - Shutdown completed.
+2025-12-21 13:01:17.620 [main] INFO  com.example.remote.RemoteApplicationTests:53 - Starting RemoteApplicationTests using Java 17.0.14 with PID 47898 (started by fish in /Users/fish/Desktop/remote)
+2025-12-21 13:01:17.622 [main] INFO  com.example.remote.RemoteApplicationTests:652 - No active profile set, falling back to 1 default profile: "default"
+2025-12-21 13:01:19.633 [main] INFO  com.zaxxer.hikari.HikariDataSource:109 - HikariPool-1 - Starting...
+2025-12-21 13:01:19.639 [main] WARN  com.zaxxer.hikari.util.DriverDataSource:68 - Registered driver with driverClassName=com.mysql.jdbc.Driver was not found, trying direct instantiation.
+2025-12-21 13:01:20.601 [main] INFO  com.zaxxer.hikari.pool.HikariPool:554 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@156cfa20
+2025-12-21 13:01:20.606 [main] INFO  com.zaxxer.hikari.HikariDataSource:122 - HikariPool-1 - Start completed.
+2025-12-21 13:01:25.670 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration:241 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-21 13:01:27.070 [main] INFO  com.example.remote.RemoteApplicationTests:59 - Started RemoteApplicationTests in 9.906 seconds (process running for 11.174)
+2025-12-21 13:01:32.920 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:349 - HikariPool-1 - Shutdown initiated...
+2025-12-21 13:01:33.440 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:351 - HikariPool-1 - Shutdown completed.
+2025-12-21 13:01:46.692 [main] INFO  com.example.remote.RemoteApplicationTests:53 - Starting RemoteApplicationTests using Java 17.0.14 with PID 48051 (started by fish in /Users/fish/Desktop/remote)
+2025-12-21 13:01:46.694 [main] INFO  com.example.remote.RemoteApplicationTests:652 - No active profile set, falling back to 1 default profile: "default"
+2025-12-21 13:01:48.475 [main] INFO  com.zaxxer.hikari.HikariDataSource:109 - HikariPool-1 - Starting...
+2025-12-21 13:01:48.482 [main] WARN  com.zaxxer.hikari.util.DriverDataSource:68 - Registered driver with driverClassName=com.mysql.jdbc.Driver was not found, trying direct instantiation.
+2025-12-21 13:01:49.407 [main] INFO  com.zaxxer.hikari.pool.HikariPool:554 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@23396fc0
+2025-12-21 13:01:49.413 [main] INFO  com.zaxxer.hikari.HikariDataSource:122 - HikariPool-1 - Start completed.
+2025-12-21 13:01:53.686 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration:241 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-21 13:01:54.872 [main] INFO  com.example.remote.RemoteApplicationTests:59 - Started RemoteApplicationTests in 8.689 seconds (process running for 9.822)
+2025-12-21 13:02:00.520 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:349 - HikariPool-1 - Shutdown initiated...
+2025-12-21 13:02:01.040 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:351 - HikariPool-1 - Shutdown completed.
+2025-12-21 17:06:32.476 [main] INFO  com.example.remote.RemoteApplicationTests:53 - Starting RemoteApplicationTests using Java 17.0.14 with PID 51082 (started by fish in /Users/fish/Desktop/remote)
+2025-12-21 17:06:32.478 [main] INFO  com.example.remote.RemoteApplicationTests:652 - No active profile set, falling back to 1 default profile: "default"
+2025-12-21 17:06:34.336 [main] INFO  com.zaxxer.hikari.HikariDataSource:109 - HikariPool-1 - Starting...
+2025-12-21 17:06:34.344 [main] WARN  com.zaxxer.hikari.util.DriverDataSource:68 - Registered driver with driverClassName=com.mysql.jdbc.Driver was not found, trying direct instantiation.
+2025-12-21 17:06:35.246 [main] INFO  com.zaxxer.hikari.pool.HikariPool:554 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@41a23470
+2025-12-21 17:06:35.252 [main] INFO  com.zaxxer.hikari.HikariDataSource:122 - HikariPool-1 - Start completed.
+2025-12-21 17:06:40.021 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration:241 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-21 17:06:41.226 [main] INFO  com.example.remote.RemoteApplicationTests:59 - Started RemoteApplicationTests in 9.181 seconds (process running for 10.45)
+2025-12-21 17:06:46.988 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:349 - HikariPool-1 - Shutdown initiated...
+2025-12-21 17:06:47.507 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:351 - HikariPool-1 - Shutdown completed.
+2025-12-21 17:08:55.535 [main] INFO  com.example.remote.RemoteApplicationTests:53 - Starting RemoteApplicationTests using Java 17.0.14 with PID 51905 (started by fish in /Users/fish/Desktop/remote)
+2025-12-21 17:08:55.538 [main] INFO  com.example.remote.RemoteApplicationTests:652 - No active profile set, falling back to 1 default profile: "default"
+2025-12-21 17:08:57.360 [main] INFO  com.zaxxer.hikari.HikariDataSource:109 - HikariPool-1 - Starting...
+2025-12-21 17:08:57.367 [main] WARN  com.zaxxer.hikari.util.DriverDataSource:68 - Registered driver with driverClassName=com.mysql.jdbc.Driver was not found, trying direct instantiation.
+2025-12-21 17:08:58.320 [main] INFO  com.zaxxer.hikari.pool.HikariPool:554 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@49d42faf
+2025-12-21 17:08:58.326 [main] INFO  com.zaxxer.hikari.HikariDataSource:122 - HikariPool-1 - Start completed.
+2025-12-21 17:09:02.798 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration:241 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-21 17:09:04.012 [main] INFO  com.example.remote.RemoteApplicationTests:59 - Started RemoteApplicationTests in 8.931 seconds (process running for 10.179)
+2025-12-21 17:09:09.781 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:349 - HikariPool-1 - Shutdown initiated...
+2025-12-21 17:09:10.297 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource:351 - HikariPool-1 - Shutdown completed.

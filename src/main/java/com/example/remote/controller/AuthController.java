@@ -3,7 +3,6 @@ package com.example.remote.controller;
 import com.example.remote.dto.LoginRequestDTO;
 import com.example.remote.dto.LoginResponseDTO;
 import com.example.remote.dto.RegisterRequestDTO;
-import com.example.remote.entity.DeviceButton;
 import com.example.remote.entity.UserInfo;
 import com.example.remote.service.ApiService;
 import com.example.remote.service.OtaService;
@@ -11,20 +10,16 @@ import com.example.remote.service.UserService;
 
 import com.example.remote.utils.ResponseVO;
 import com.example.remote.utils.Result;
-import org.apache.catalina.User;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.*;
-import org.springframework.web.client.RestTemplate;
 
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.util.Base64;
-import java.util.HashMap;
-import java.util.Map;
 import java.util.UUID;
 
 @Controller
@@ -104,7 +99,7 @@ public class AuthController {
     @PostMapping("/{open_id}/mac/{mac}/ota_check")
     @ResponseBody
     public ResponseVO<Boolean> otaCheck(@PathVariable(value = "open_id") String openId, @PathVariable(value = "mac") String mac, @RequestBody RegisterRequestDTO req) {
-        boolean needOta = otaService.NeedOta(openId, mac);
+        boolean needOta = otaService.needOta(openId, mac);
         return Result.success(needOta);
     }
     

@@ -1,1 +1,20 @@
-2025-12-20 23:24:33.173 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 12:28:39.136 [MQTT Ping: provider-id_outbound] ERROR o.eclipse.paho.client.mqttv3.internal.ClientState:210 - provider-id_outbound: Timed out as no write activity, keepAlive=60,000,000,000 lastOutboundActivity=29,702,247,028,124 lastInboundActivity=29,702,228,265,716 time=29,838,689,576,262 lastPing=0
+2025-12-21 12:28:39.145 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 12:29:40.070 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 12:30:13.285 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 12:59:37.638 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:01.273 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:02.585 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:04.908 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:07.226 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:08.888 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:10.504 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:12.477 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:13.887 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:15.135 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:16.446 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:17.778 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:19.072 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:21.771 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:23.034 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request
+2025-12-21 13:00:33.635 [MQTT Rec: provider-id_outbound] ERROR o.s.i.mqtt.outbound.MqttPahoMessageHandler:140 - Lost connection; will attempt reconnect on next request

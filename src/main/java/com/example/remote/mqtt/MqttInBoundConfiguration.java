@@ -1,12 +1,10 @@
 package com.example.remote.mqtt;
 
-import com.example.remote.aspect.LogAspect;
+import com.example.remote.dao.OtaInfoRepository;
 import com.example.remote.dto.MqttRequestDTO;
-import com.example.remote.entity.ButtonExtend;
-import com.example.remote.entity.ButtonMqtt;
-import com.example.remote.entity.ButtonMqttData;
-import com.example.remote.entity.ResponseMqtt;
+import com.example.remote.entity.*;
 import com.example.remote.service.DeviceService;
+import com.example.remote.service.OtaService;
 import com.example.remote.utils.JsonUtil;
 import com.example.remote.utils.LogUtils;
 import org.eclipse.paho.client.mqttv3.MqttConnectOptions;
@@ -27,6 +25,7 @@ import org.springframework.messaging.*;
 import org.springframework.integration.mqtt.core.MqttPahoClientFactory;
 
 import java.io.IOException;
+import java.util.HashMap;
 import java.util.Map;
 import java.util.UUID;
 
@@ -47,6 +46,12 @@ public class MqttInBoundConfiguration {
 
     @Autowired
     private DeviceService deviceService;
+
+    @Autowired
+    private OtaService otaService;
+
+    @Autowired
+    private OtaInfoRepository otaInfoRepository;
 
     @Bean
     public MessageChannel mqttInputChannel() {
@@ -147,6 +152,7 @@ public class MqttInBoundConfiguration {
                                 String mac = (String) objectMap.get("mac");
                                 String version = (String) objectMap.get("ver");
                                 if (mac.length() > 0) {
+                                    AutoOta(mac, version);
                                     deviceService.updateDeviceStatusAndVersion(mac.toLowerCase(), version);
                                     String sendTopic = "root/topic/device/"+mac+"/distribute";
                                     SendResponseMqtt(sendTopic, 4, (int)data.getSn(), 0);
@@ -181,4 +187,47 @@ public class MqttInBoundConfiguration {
         mqttGateWayService.sendMessageToMqtt(json, topic);
     }
 
+    public void AutoOta(String mac, String version) throws Exception {
+        LogUtils.info(logger, "判断是否需要自动ota：{}，版本：{}", mac, version);
+        boolean needOta = otaService.needAutoOta(mac, version);
+        if (!needOta){
+            return;
+        }
+        LogUtils.info(logger, "自动ota中：{}，版本：{}", mac, version);
+        // 从otaInfo中查询未删除的ota信息
+        OtaInfo otaInfo = otaInfoRepository.findFirstByIsDeleteOrderByIdAsc(0);
+        if (otaInfo == null) {
+            return;
+        }
+
+        // 构建MQTT响应对象
+        ResponseMqtt responseMqtt = new ResponseMqtt();
+        responseMqtt.setCmdType(7);
+        responseMqtt.setSn(1);
+        mac = mac.toUpperCase();
+
+        Map<String, Object> data = new HashMap<>();
+        data.put("mac", mac);
+        // otaInfo.getVersion() 转换成int
+        String[] deviceVersionParts = otaInfo.getVersion().split("\\.");
+        int otaVersionValue = Integer.parseInt(deviceVersionParts[0]) * 10000 + Integer.parseInt(deviceVersionParts[1]) * 100 + Integer.parseInt(deviceVersionParts[2]);
+        data.put("ver", otaVersionValue);
+        data.put("url", otaInfo.getUrl());
+        responseMqtt.setData(data);
+
+        // 设置MQTT主题
+        String topic = "root/topic/device/" + mac + "/distribute";
+
+        try {
+            // 将对象转换为JSON字符串
+            String jsonStr = JsonUtil.toJson(responseMqtt);
+            // 发送MQTT消息
+            mqttGateWayService.sendMessageToMqtt(jsonStr, topic);
+            return;
+        } catch (IOException e) {
+            // 处理异常
+            e.printStackTrace();
+            return;
+        }
+    }
 }

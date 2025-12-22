@@ -28,13 +28,14 @@ public class OtaController {
     @ResponseBody
     public ResponseVO OtaPush(@PathVariable(value = "mac") String mac, @RequestBody OtaRequest otaRequest) {
 //        System.out.println("start ota");
+        // mac切换成全大写
+        mac = mac.toUpperCase();
         logger.info("start ota");
         ResponseMqtt responseMqtt = new ResponseMqtt();
         responseMqtt.setCmdType(7);
         responseMqtt.setSn(1);
         Map<String, Object> map = new HashMap();
         map.put("mac", mac);
-        String B8F8620512AC = "";
         map.put("ver", otaRequest.getVer());
         map.put("url", otaRequest.getUrl());
         responseMqtt.setData(map);

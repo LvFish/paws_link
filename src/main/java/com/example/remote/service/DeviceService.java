@@ -55,6 +55,14 @@ public class DeviceService {
         return device;
     }
 
+    public Device getDeviceByMac(String mac) {
+        Device device = deviceRepository.findDeviceByMacAndIsDelete(mac, 0);
+        if (device == null || device.getIsDelete() == 1){
+            return null;
+        }
+        return device;
+    }
+
     public List<Device> findDeviceByUserId(String openId) {
         return deviceRepository.findDeviceByOpenIdAndIsDelete(openId, 0);
     }

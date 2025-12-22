@@ -27,7 +27,7 @@ public class OtaService {
     @Qualifier("mqttGateWay")
     private MqttGateWay mqttGateWayService;
 
-    public boolean NeedOta(String openId, String mac) {
+    public boolean needOta(String openId, String mac) {
         // 从otaInfo中查询未删除的ota信息
         OtaInfo otaInfo = otaInfoRepository.findFirstByIsDeleteOrderByIdAsc(0);
         if (otaInfo == null) {
@@ -68,7 +68,54 @@ public class OtaService {
         int otaVersionValue = otaMajor * 10000 + otaMinor * 100 + otaPatch;
         
         // 如果设备版本小于OTA版本，则返回false，否则返回true
-        return deviceVersionValue >= otaVersionValue;
+        return deviceVersionValue < otaVersionValue;
+    }
+
+    public boolean needAutoOta(String mac, String version) {
+        // 从otaInfo中查询未删除的ota信息
+        OtaInfo otaInfo = otaInfoRepository.findFirstByIsDeleteOrderByIdAsc(0);
+        if (otaInfo == null) {
+            return false;
+        }
+
+        // 获取设备信息
+        Device device = deviceService.getDeviceByMac(mac);
+        if (device != null) {
+            return false;
+        }
+
+        // 比较设备版本与OTA版本
+        String deviceVersion = version;
+        String otaVersion = otaInfo.getVersion();
+
+        // 将xx.xx.xx转换成三个数字
+        String[] deviceVersionParts = deviceVersion.split("\\.");
+        String[] otaVersionParts = otaVersion.split("\\.");
+
+        if (deviceVersion.length() <= 0) {
+            return false;
+        }
+        if (deviceVersionParts.length != 3 || otaVersionParts.length != 3) {
+            return false;
+        }
+
+        int deviceMajor = Integer.parseInt(deviceVersionParts[0]);
+        int deviceMinor = Integer.parseInt(deviceVersionParts[1]);
+        int devicePatch = Integer.parseInt(deviceVersionParts[2]);
+
+        int otaMajor = Integer.parseInt(otaVersionParts[0]);
+        int otaMinor = Integer.parseInt(otaVersionParts[1]);
+        int otaPatch = Integer.parseInt(otaVersionParts[2]);
+
+        // 计算版本数值
+        int deviceVersionValue = deviceMajor * 10000 + deviceMinor * 100 + devicePatch;
+        int otaVersionValue = otaMajor * 10000 + otaMinor * 100 + otaPatch;
+
+        if (deviceVersionValue >= otaVersionValue) {
+            return false;
+        }
+        // 如果设备版本小于OTA版本，则返回false，否则返回true
+        return true;
     }
     
     public boolean deviceOta(String openId, String mac) {
@@ -83,6 +130,7 @@ public class OtaService {
         if (otaInfo == null) {
             return false;
         }
+        mac = mac.toUpperCase();
         
         // 构建MQTT响应对象
         ResponseMqtt responseMqtt = new ResponseMqtt();
@@ -91,7 +139,7 @@ public class OtaService {
         
         Map<String, Object> data = new HashMap<>();
         data.put("mac", mac);
-        // otaInfo.getVersion() 转换成int
+//         otaInfo.getVersion() 转换成int
         String[] deviceVersionParts = otaInfo.getVersion().split("\\.");
         int otaVersionValue = Integer.parseInt(deviceVersionParts[0]) * 10000 + Integer.parseInt(deviceVersionParts[1]) * 100 + Integer.parseInt(deviceVersionParts[2]);
         data.put("ver", otaVersionValue);
