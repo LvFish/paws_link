@@ -27,7 +27,7 @@ public class UploadController {
     @Autowired
     private DeviceService deviceService;
 
-    @PostMapping(("/log"))
+    @PostMapping(("/log/tttt"))
     public ResponseVO<String> uploadLog(@PathVariable String mac, @RequestParam("file") MultipartFile file) {
         // 1. 检查文件是否为空
         if (file.isEmpty()) {

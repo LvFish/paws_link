@@ -88,7 +88,7 @@ public class OssUploadController {
         }
     }
 
-    @PostMapping("/upload-file/{mac}")
+    @PostMapping("/upload-file2/{mac}")
     public ResponseVO<String> uploadFile(@PathVariable String mac, @RequestParam("file") MultipartFile file,
                                                            @RequestParam(value = "folder", required = false) String folder) {
         try {

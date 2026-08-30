@@ -17,7 +17,7 @@ public interface DeviceRepository extends JpaRepository<Device, Long> {
 
     Device findDeviceByDeviceId(long deviceId);
 
-    Device findDeviceByMacAndIsDelete(String mac, int isDelete);
+    Device findFirstByMacAndIsDeleteOrderByDeviceIdAsc(String mac, int isDelete);
 
     List<Device> findByUpdateTimeAfterAndIsDelete(long updateTime, int isDelete);
 

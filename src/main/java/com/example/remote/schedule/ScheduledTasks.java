@@ -53,16 +53,28 @@ public class ScheduledTasks {
      */
     @Scheduled(cron = "0 0/20 * * * ?")
     public void scheduleTaskWithFixedRate() {
-        System.out.println("Fixed Rate Task - 执行时间: " + dateTimeFormatter.format(LocalDateTime.now()));
+        LogUtils.info(logger, "Fixed Rate Task - 执行时间: {}", dateTimeFormatter.format(LocalDateTime.now()));
+        scheduleTaskWithCar();
+    }
+
+    @Scheduled(cron = "0 19,39,59 * * * ?")
+    public void scheduleTaskWithFixedRateV2() {
+        LogUtils.info(logger, "Fixed Rate Task - 执行时间: {}", dateTimeFormatter.format(LocalDateTime.now()));
+        scheduleTaskWithCar();
+    }
+
+    @Scheduled(cron = "0 1,21,41 * * * ?")
+    public void scheduleTaskWithFixedRateV3() {
+        LogUtils.info(logger, "Fixed Rate Task - 执行时间: {}", dateTimeFormatter.format(LocalDateTime.now()));
         scheduleTaskWithCar();
     }
 
     // 从0点开始，每三个小时执行一次
-    @Scheduled(cron = "0 0/10 * * * ?")
-    public void scheduleTaskWithFixedRateV2() {
-        System.out.println("Fixed Rate Task - 执行时间: " + dateTimeFormatter.format(LocalDateTime.now()));
-//        scheduleTaskWithDoor();
-    }
+//     @Scheduled(cron = "0 0/10 * * * ?")
+//     public void scheduleTaskWithFixedRateV2() {
+//         System.out.println("Fixed Rate Task - 执行时间: " + dateTimeFormatter.format(LocalDateTime.now()));
+// //        scheduleTaskWithDoor();
+//     }
 
     public void scheduleTaskWithDoor() {
         LogUtils.info(logger, "scheduleTaskWithDoor");
@@ -109,15 +121,18 @@ public class ScheduledTasks {
         }
         for (String mac : macSet) {
             LogUtils.info(logger, "device mac: {}", mac);
-            // 发送信号
-            try {
-                sendManual(mac);
-                //休眠1s
-                Thread.sleep(1000);
-                sendCloseLight(mac);
-            } catch (IOException | InterruptedException e) {
-                throw new RuntimeException(e);
-            }
+            // 异步发送信号
+            new Thread(() -> {
+                try {
+                    sendManual(mac);
+                    // 休眠1s
+                    Thread.sleep(1000);
+                    sendCloseLight(mac);
+                } catch (IOException | InterruptedException e) {
+                    String msg = String.format("异步发送消息失败, mac: %s", mac);
+                    LogUtils.error(logger, msg, e);
+                }
+            }).start();
         }
     }
 

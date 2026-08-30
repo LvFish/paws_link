@@ -56,7 +56,7 @@ public class DeviceService {
     }
 
     public Device getDeviceByMac(String mac) {
-        Device device = deviceRepository.findDeviceByMacAndIsDelete(mac, 0);
+        Device device = deviceRepository.findFirstByMacAndIsDeleteOrderByDeviceIdAsc(mac, 0);
         if (device == null || device.getIsDelete() == 1){
             return null;
         }
